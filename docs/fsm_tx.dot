@@ -1,0 +1,8 @@
+digraph TX { rankdir=LR; bgcolor=white; node[shape=circle,fontname="DejaVu Sans",fontsize=11,width=1.1,fixedsize=true,style=filled,fillcolor="#e3f2fd",color="#1565c0"]; edge[fontname="DejaVu Sans",fontsize=9];
+ label="FSM передавача uart_tx"; labelloc=t; fontname="DejaVu Sans"; fontsize=13;
+ rst[shape=point,width=0.12]; rst->IDLE[label="rst"];
+ IDLE[label="IDLE\ntx=1"]; START[label="START\ntx=0"]; DATA[label="DATA\ntx=d[i]"]; STOP[label="STOP\ntx=1"];
+ IDLE->IDLE[label="!tx_start"]; IDLE->START[label="tx_start /\nshreg<=tx_data"];
+ START->START[label="cnt<CPB-1"]; START->DATA[label="cnt=CPB-1"];
+ DATA->DATA[label="cnt=CPB-1, i<7 / i++"]; DATA->STOP[label="cnt=CPB-1, i=7"];
+ STOP->STOP[label="cnt<CPB-1"]; STOP->IDLE[label="cnt=CPB-1 /\ntx_done=1"]; }

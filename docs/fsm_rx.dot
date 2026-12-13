@@ -1,0 +1,7 @@
+digraph RX { rankdir=LR; bgcolor=white; node[shape=circle,fontname="DejaVu Sans",fontsize=11,width=1.1,fixedsize=true,style=filled,fillcolor="#fce4ec",color="#c62828"]; edge[fontname="DejaVu Sans",fontsize=9];
+ label="FSM приймача uart_rx (CPB = CLK/BAUD = 104)"; labelloc=t; fontname="DejaVu Sans"; fontsize=13;
+ rst[shape=point,width=0.12]; rst->IDLE[label="rst"];
+ IDLE->IDLE[label="rx=1"]; IDLE->START[label="rx=0 (спад)"];
+ START->START[label="cnt<CPB/2"]; START->DATA[label="cnt=CPB/2, rx=0"]; START->IDLE[label="cnt=CPB/2, rx=1\n(завада)"];
+ DATA->DATA[label="cnt=CPB-1, i<7 /\nshreg<={rx,shreg[7:1]}"]; DATA->STOP[label="cnt=CPB-1, i=7"];
+ STOP->STOP[label="cnt<CPB-1"]; STOP->IDLE[label="cnt=CPB-1:\nrx=1 → rx_valid\nrx=0 → rx_error"]; }
