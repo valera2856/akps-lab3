@@ -1,0 +1,218 @@
+Warning: No PCF file specified; IO pins will be placed automatically
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:       46 LCs used as LUT4 only
+Info:       28 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:       28 LCs used as DFF only
+Info: Packing carries..
+Info:        2 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 56)
+Info: promoting rst$SB_IO_IN [reset] (fanout 33)
+Info: Constraining chains...
+Info:        4 LCs used to legalise carry chains.
+Info: Checksum: 0x9c0efe6b
+
+Info: Annotating ports with timing budgets for target frequency 12.00 MHz
+Info: Checksum: 0xce6426b5
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:   110/ 1280     8%
+Info: 	        ICESTORM_RAM:     0/   16     0%
+Info: 	               SB_IO:    25/  112    22%
+Info: 	               SB_GB:     2/    8    25%
+Info: 	        ICESTORM_PLL:     0/    1     0%
+Info: 	         SB_WARMBOOT:     0/    1     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 94 cells, random placement wirelen = 1664.
+Info:     at initial placer iter 0, wirelen = 274
+Info:     at initial placer iter 1, wirelen = 275
+Info:     at initial placer iter 2, wirelen = 272
+Info:     at initial placer iter 3, wirelen = 272
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type ICESTORM_LC: wirelen solved = 272, spread = 461, legal = 530; time = 0.00s
+Info:     at iteration #1, type SB_GB: wirelen solved = 530, spread = 535, legal = 536; time = 0.00s
+Info:     at iteration #1, type ALL: wirelen solved = 279, spread = 462, legal = 543; time = 0.00s
+Info:     at iteration #2, type ICESTORM_LC: wirelen solved = 288, spread = 460, legal = 530; time = 0.00s
+Info:     at iteration #2, type SB_GB: wirelen solved = 524, spread = 529, legal = 530; time = 0.00s
+Info:     at iteration #2, type ALL: wirelen solved = 280, spread = 428, legal = 502; time = 0.00s
+Info:     at iteration #3, type ICESTORM_LC: wirelen solved = 301, spread = 430, legal = 485; time = 0.00s
+Info:     at iteration #3, type SB_GB: wirelen solved = 479, spread = 484, legal = 485; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 297, spread = 426, legal = 512; time = 0.00s
+Info:     at iteration #4, type ICESTORM_LC: wirelen solved = 316, spread = 438, legal = 488; time = 0.00s
+Info:     at iteration #4, type SB_GB: wirelen solved = 482, spread = 487, legal = 488; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 308, spread = 431, legal = 495; time = 0.00s
+Info:     at iteration #5, type ICESTORM_LC: wirelen solved = 321, spread = 449, legal = 485; time = 0.00s
+Info:     at iteration #5, type SB_GB: wirelen solved = 479, spread = 484, legal = 485; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 318, spread = 444, legal = 508; time = 0.00s
+Info:     at iteration #6, type ICESTORM_LC: wirelen solved = 341, spread = 471, legal = 491; time = 0.00s
+Info:     at iteration #6, type SB_GB: wirelen solved = 485, spread = 490, legal = 491; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 350, spread = 458, legal = 489; time = 0.00s
+Info:     at iteration #7, type ICESTORM_LC: wirelen solved = 342, spread = 453, legal = 499; time = 0.00s
+Info:     at iteration #7, type SB_GB: wirelen solved = 493, spread = 498, legal = 499; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 332, spread = 440, legal = 540; time = 0.00s
+Info:     at iteration #8, type ICESTORM_LC: wirelen solved = 354, spread = 464, legal = 528; time = 0.00s
+Info:     at iteration #8, type SB_GB: wirelen solved = 522, spread = 527, legal = 528; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 350, spread = 456, legal = 510; time = 0.00s
+Info:     at iteration #9, type ICESTORM_LC: wirelen solved = 358, spread = 449, legal = 526; time = 0.00s
+Info:     at iteration #9, type SB_GB: wirelen solved = 520, spread = 525, legal = 526; time = 0.00s
+Info:     at iteration #9, type ALL: wirelen solved = 352, spread = 448, legal = 509; time = 0.00s
+Info:     at iteration #10, type ICESTORM_LC: wirelen solved = 368, spread = 473, legal = 543; time = 0.00s
+Info:     at iteration #10, type SB_GB: wirelen solved = 537, spread = 542, legal = 543; time = 0.00s
+Info:     at iteration #10, type ALL: wirelen solved = 360, spread = 471, legal = 536; time = 0.00s
+Info:     at iteration #11, type ICESTORM_LC: wirelen solved = 363, spread = 453, legal = 488; time = 0.00s
+Info:     at iteration #11, type SB_GB: wirelen solved = 482, spread = 487, legal = 488; time = 0.00s
+Info:     at iteration #11, type ALL: wirelen solved = 354, spread = 462, legal = 510; time = 0.00s
+Info: HeAP Placer Time: 0.04s
+Info:   of which solving equations: 0.03s
+Info:   of which spreading cells: 0.00s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 35, wirelen = 489
+Info:   at iteration #5: temp = 0.000000, timing cost = 38, wirelen = 326
+Info:   at iteration #10: temp = 0.000000, timing cost = 29, wirelen = 290
+Info:   at iteration #15: temp = 0.000000, timing cost = 28, wirelen = 287
+Info:   at iteration #20: temp = 0.000000, timing cost = 28, wirelen = 279
+Info:   at iteration #20: temp = 0.000000, timing cost = 28, wirelen = 279 
+Info: SA placement time 0.04s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 209.60 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 3.95 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 2.79 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 78562,  78728) |********** 
+Info: [ 78728,  78894) | 
+Info: [ 78894,  79060) | 
+Info: [ 79060,  79226) |*************** 
+Info: [ 79226,  79392) |*** 
+Info: [ 79392,  79558) |** 
+Info: [ 79558,  79724) |**** 
+Info: [ 79724,  79890) |*********************** 
+Info: [ 79890,  80056) |**** 
+Info: [ 80056,  80222) |********************** 
+Info: [ 80222,  80388) |******** 
+Info: [ 80388,  80554) |************************* 
+Info: [ 80554,  80720) |************************ 
+Info: [ 80720,  80886) |****************** 
+Info: [ 80886,  81052) |****************** 
+Info: [ 81052,  81218) |************************ 
+Info: [ 81218,  81384) |******* 
+Info: [ 81384,  81550) |********* 
+Info: [ 81550,  81716) |** 
+Info: [ 81716,  81882) |****************************************** 
+Info: Checksum: 0x483c512a
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 327 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        376 |       30        334 |   30   334 |         0|       0.03       0.03|
+Info: Routing complete.
+Info: Router1 time 0.03s
+Info: Checksum: 0x9ea3521d
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u_rx.state_SB_DFF_Q_1_D_SB_LUT4_O_I2_SB_LUT4_I2_2_LC.O
+Info:  0.6  1.1    Net u_rx.clk_cnt[3] budget 20.379999 ns (1,4) -> (1,4)
+Info:                Sink u_rx.state_SB_DFF_Q_3_D_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_LC.I1
+Info:                Defined in:
+Info:                  rtl/uart_top.v:24.49-26.69
+Info:                  rtl/uart_rx.v:32.18-32.25
+Info:  0.4  1.5  Source u_rx.state_SB_DFF_Q_3_D_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_LC.O
+Info:  0.6  2.1    Net u_rx.state_SB_DFF_Q_3_D_SB_LUT4_O_I0_SB_LUT4_O_I1[0] budget 20.379000 ns (1,4) -> (2,4)
+Info:                Sink u_rx.state_SB_DFF_Q_3_D_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_I2_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  2.5  Source u_rx.state_SB_DFF_Q_3_D_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_I2_LC.O
+Info:  1.3  3.8    Net u_rx.state_SB_DFF_Q_1_D_SB_LUT4_O_I2[0] budget 20.384001 ns (2,4) -> (4,5)
+Info:                Sink u_rx.rx_error_SB_DFFSR_Q_R_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  4.2  Source u_rx.rx_error_SB_DFFSR_Q_R_SB_LUT4_O_LC.O
+Info:  1.3  5.5    Net u_rx.rx_error_SB_DFFSR_Q_R budget 20.384001 ns (4,5) -> (4,6)
+Info:                Sink u_rx.rx_error_SB_DFFSR_Q_DFFLC.SR
+Info:  0.1  5.6  Setup u_rx.rx_error_SB_DFFSR_Q_DFFLC.SR
+Info: 1.8 ns logic, 3.8 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info: curr total
+Info:  0.0  0.0  Source rst$sb_io.D_IN_0
+Info:  1.9  1.9    Net rst$SB_IO_IN budget 27.493000 ns (8,0) -> (2,4)
+Info:                Sink u_rx.shreg_SB_DFFESR_Q_E_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  rtl/uart_top.v:21.49-23.56
+Info:                  rtl/uart_tx.v:12.23-12.26
+Info:  0.3  2.2  Source u_rx.shreg_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:  0.6  2.8    Net u_rx.shreg_SB_DFFESR_Q_E[3] budget 20.382999 ns (2,4) -> (2,3)
+Info:                Sink u_rx.bit_idx_SB_DFFESR_Q_E_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3  3.1  Source u_rx.bit_idx_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:  1.8  5.0    Net u_rx.bit_idx_SB_DFFESR_Q_E budget 20.382000 ns (2,3) -> (1,2)
+Info:                Sink u_rx.bit_idx_SB_DFFESR_Q_D_SB_LUT4_O_LC.CEN
+Info:  0.1  5.1  Setup u_rx.bit_idx_SB_DFFESR_Q_D_SB_LUT4_O_LC.CEN
+Info: 0.7 ns logic, 4.3 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source u_tx.state_SB_DFFESR_Q_D_SB_LUT4_O_1_LC.O
+Info:  0.6  1.1    Net tx_start_SB_LUT4_I2_O[1] budget 20.355000 ns (9,4) -> (9,4)
+Info:                Sink tx_busy_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  1.5  Source tx_busy_SB_LUT4_O_LC.O
+Info:  1.3  2.8    Net tx_busy$SB_IO_OUT budget 41.207001 ns (9,4) -> (9,0)
+Info:                Sink tx_busy$sb_io.D_OUT_0
+Info:                Defined in:
+Info:                  rtl/uart_top.v:21.49-23.56
+Info:                  rtl/uart_tx.v:16.23-16.30
+Info: 0.9 ns logic, 1.9 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 179.12 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 5.07 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 2.84 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 77750,  77961) |******** 
+Info: [ 77961,  78172) |******** 
+Info: [ 78172,  78383) |********* 
+Info: [ 78383,  78594) |*** 
+Info: [ 78594,  78805) | 
+Info: [ 78805,  79016) |* 
+Info: [ 79016,  79227) |** 
+Info: [ 79227,  79438) |************* 
+Info: [ 79438,  79649) |********** 
+Info: [ 79649,  79860) |********************************* 
+Info: [ 79860,  80071) |************************** 
+Info: [ 80071,  80282) |******** 
+Info: [ 80282,  80493) |*********** 
+Info: [ 80493,  80704) |* 
+Info: [ 80704,  80915) |*************** 
+Info: [ 80915,  81126) |****** 
+Info: [ 81126,  81337) |********** 
+Info: [ 81337,  81548) |********************************************* 
+Info: [ 81548,  81759) |******************* 
+Info: [ 81759,  81970) |******************************** 
+1 warning, 0 errors
+
+Info: Program finished normally.

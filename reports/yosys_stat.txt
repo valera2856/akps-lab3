@@ -1,0 +1,16 @@
+=== uart_top ===
+
+   Number of wires:                 81
+   Number of wire bits:            226
+   Number of public wires:          81
+   Number of public wire bits:     226
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                142
+     SB_CARRY                       12
+     SB_DFF                          6
+     SB_DFFESR                      32
+     SB_DFFSR                       17
+     SB_DFFSS                        1
+     SB_LUT4                        74
