@@ -1,0 +1,20 @@
+VCD info: dumpfile uart.vcd opened for output.
+=== Тест 1: петля TX -> RX, 8 байтів ===
+[  84.5 us] OK    TX=0x55  RX=0x55
+[ 188.7 us] OK    TX=0xa3  RX=0xa3
+[ 292.8 us] OK    TX=0x00  RX=0x00
+[ 397.0 us] OK    TX=0xff  RX=0xff
+[ 501.2 us] OK    TX=0x13  RX=0x13
+[ 605.3 us] OK    TX=0x4b  RX=0x4b
+[ 709.5 us] OK    TX=0x49  RX=0x49
+[ 813.7 us] OK    TX=0x01  RX=0x01
+=== Тест 2: помилка кадру (стоп-біт = 0) ===
+OK    rx_error виставлено, байт відкинуто
+=== Тест 3: завада (імпульс 0 коротший за пів біта) ===
+OK    хибного старту немає
+=== Тест 4: прийом після помилки ===
+[1136.6 us] OK    TX=0x3c  RX=0x3c
+--------------------------------------------
+РЕЗУЛЬТАТ: пройдено 11, помилок 0
+ALL TESTS PASSED
+tb/tb_uart.v:99: $finish called at 1157884263 (1ps)
